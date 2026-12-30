@@ -1,7 +1,7 @@
 {
   "id": "questionpunk",
   "name": "QuestionPunk",
-  "version": "1.2.0",
+  "version": "1.3.3",
   "description": "Create and review survey drafts, publish requested studies, and analyze QuestionPunk results.",
   "skills": [
     "./skills"
